@@ -60,6 +60,7 @@
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0686-repeated-string-match/) | Medium |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1392-longest-happy-prefix/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
@@ -97,12 +98,14 @@
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
@@ -116,4 +119,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
+## Suffix Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
+## Suffix Automaton
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
+## Suffix Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
 <!---LeetCode Topics End-->
