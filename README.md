@@ -65,6 +65,7 @@
 | [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0058-length-of-last-word](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0459-repeated-substring-pattern/) | Easy |
