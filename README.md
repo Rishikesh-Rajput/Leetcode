@@ -16,6 +16,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -58,6 +59,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
@@ -123,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
