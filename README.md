@@ -22,6 +22,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -60,6 +61,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0214-shortest-palindrome/) | Hard |
@@ -134,6 +136,7 @@
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [1316-distinct-echo-substrings](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1316-distinct-echo-substrings/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
