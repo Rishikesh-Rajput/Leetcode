@@ -17,6 +17,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
+| [0066-plus-one](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -24,6 +25,7 @@
 | [0001-two-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0053-maximum-subarray](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+| [0066-plus-one](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
