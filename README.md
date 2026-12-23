@@ -20,6 +20,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -121,6 +122,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/Rishikesh-Rajput/Leetcode/tree/main/0187-repeated-dna-sequences/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
